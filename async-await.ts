@@ -1,8 +1,8 @@
 import { createConnection } from 'node:net';
 import { createInterface } from 'node:readline';
 
-const HOST: string = '0.tcp.eu.ngrok.io';   // ← replace with the IP your prof gives
-const PORT: number = 27025;              // ← replace with the port your prof gives
+const HOST: string = '0.tcp.eu.ngrok.io';   
+const PORT: number = 27025;              
 
 const client = createConnection({ host: HOST, port: PORT }, function (): void {
     console.log('Connected! Type a message and press Enter.');
